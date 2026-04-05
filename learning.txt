@@ -1,1 +1,1 @@
-So far, I have learned how to use Git and GitHub to manage my projects, track changes, and collaborate with others. I have also started practicing cloning repositories, committing changes, and pushing updates to the remote repository.
+What I have learned from this course
