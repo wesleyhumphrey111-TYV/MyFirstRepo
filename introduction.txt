@@ -1,0 +1,2 @@
+Hello! My name is Wesley Achiando. I am learning GitHub to manage my projects and track my progress. I am excited to explore version control and collaborate with others.
+This repository is my first step in learning GitHub and experimenting with commits, files, and repositories.
